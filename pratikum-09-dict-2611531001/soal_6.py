@@ -15,3 +15,12 @@ for day, courses in schedule.items():
         busiest_day = day
 
 print("Busiest Day:", busiest_day, "(" + str(most_courses) + ")")
+
+course = input("Mata kuliah:")
+count = 0
+
+for day, courses in schedule.items():
+    if course in courses:
+        count += 1
+
+print(course + ':', count , "days")
